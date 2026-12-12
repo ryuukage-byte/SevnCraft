@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #0f1116;
+    color: #f1f5f9;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Subtle dark workstation scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #13161d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b313f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4659;
+}
+
+/* Classic Minecraft 9-slice GUI bevel styles */
+.mc-gui-stone {
+  background-color: #c6c6c6;
+  box-shadow:
+    inset 3px 3px 0 #ffffff,
+    inset -3px -3px 0 #555555,
+    0 0 0 2px #000000;
+}
+
+.mc-gui-dark {
+  background-color: #2b2f3a;
+  box-shadow:
+    inset 3px 3px 0 #4a5163,
+    inset -3px -3px 0 #171920,
+    0 0 0 2px #090a0d;
+}
+
+.mc-gui-runic {
+  background-color: #24222c;
+  box-shadow:
+    inset 3px 3px 0 #5b5272,
+    inset -3px -3px 0 #14121a,
+    0 0 0 2px #08070b;
+}
+
+.mc-slot-stone {
+  background-color: #8b8b8b;
+  box-shadow:
+    inset 2px 2px 0 #373737,
+    inset -2px -2px 0 #ffffff;
+}
+
+.mc-slot-dark {
+  background-color: #1b1e26;
+  box-shadow:
+    inset 2px 2px 0 #0d0e13,
+    inset -2px -2px 0 #404656;
+}
+
+.mc-slot-runic {
+  background-color: #181520;
+  box-shadow:
+    inset 2px 2px 0 #0c0a12,
+    inset -2px -2px 0 #50466b;
+}
+
+.mc-button-stone {
+  background-color: #9e9e9e;
+  box-shadow:
+    inset 2px 2px 0 #d5d5d5,
+    inset -2px -2px 0 #545454,
+    0 0 0 1px #000000;
+}
+
+.mc-button-stone:hover {
+  background-color: #7e8ea8;
+  box-shadow:
+    inset 2px 2px 0 #b8c7e0,
+    inset -2px -2px 0 #3e4b61,
+    0 0 0 1px #ffffff;
+}
+
+.mc-button-dark {
+  background-color: #3a4050;
+  box-shadow:
+    inset 2px 2px 0 #586075,
+    inset -2px -2px 0 #212530,
+    0 0 0 1px #090b0f;
+}
+
+.mc-button-dark:hover {
+  background-color: #2d5a47;
+  box-shadow:
+    inset 2px 2px 0 #458a6c,
+    inset -2px -2px 0 #1a382b,
+    0 0 0 1px #86efac;
+}

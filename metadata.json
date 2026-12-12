@@ -1,0 +1,6 @@
+{
+  "name": "Blockforge Studio",
+  "description": "Visual Minecraft mod studio for designing custom blocks, items, mobs, and container UIs with direct NeoForge and Fabric export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
